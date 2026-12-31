@@ -103,7 +103,7 @@ public final class RangiPlugin extends JavaPlugin implements Listener {
         uprawnienia.put(p.getUniqueId(), a);
         p.updateCommands();
 
-        p.playerListName(r.prefiks().append(Component.text(p.getName(), r.nick())));
+        p.playerListName(r.prefiks().append(Component.text(p.getName(), r.kolor())));
 
         Scoreboard tablica = Bukkit.getScoreboardManager().getMainScoreboard();
         Team t = tablica.getTeam(r.druzyna());
@@ -138,7 +138,7 @@ public final class RangiPlugin extends JavaPlugin implements Listener {
         Ranga r = online.get(e.getPlayer().getUniqueId());
         if (r == null) return;
         e.renderer(ChatRenderer.viewerUnaware((gracz, nazwa, wiadomosc) -> r.prefiks()
-                .append(Component.text(gracz.getName(), r.nick()))
+                .append(Component.text(gracz.getName(), r.kolor()))
                 .append(Component.text(": ", NamedTextColor.DARK_GRAY))
                 .append(wiadomosc.colorIfAbsent(NamedTextColor.WHITE))));
     }

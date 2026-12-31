@@ -11,8 +11,8 @@ rangi:
     uprawnienia: []
   vip:
     nazwa: "VIP"
-    kolor: "#55FF55"
-    nick: green
+    kolor: "#FFFF55"
+    nick: yellow
     uprawnienia: []
   svip:
     nazwa: "SVIP"
@@ -21,8 +21,8 @@ rangi:
     uprawnienia: []
   sponsor:
     nazwa: "Sponsor"
-    kolor: "#55FFFF"
-    nick: aqua
+    kolor: "#5555FF"
+    nick: blue
     uprawnienia: []
   lori:
     nazwa: "Lori"
@@ -31,19 +31,19 @@ rangi:
     uprawnienia: []
   budowlaniec:
     nazwa: "Budowlaniec"
-    kolor: "#00AAAA"
-    nick: dark_aqua
+    kolor: "#8B4513"
+    nick: gold
     osobne: true
     uprawnienia: [minecraft.command.gamemode, minecraft.command.teleport]
   testhelper:
     nazwa: "TestHelper"
-    kolor: "#FFFF55"
-    nick: yellow
+    kolor: "#55FF55"
+    nick: green
     uprawnienia: []
   helper:
     nazwa: "Helper"
-    kolor: "#5555FF"
-    nick: blue
+    kolor: "#55FFFF"
+    nick: aqua
     uprawnienia: [minecraft.command.kick]
   mod:
     nazwa: "Mod"
@@ -57,8 +57,8 @@ rangi:
     uprawnienia: [minecraft.command.gamemode, minecraft.command.give, kasyno.admin, prace.admin, bp.admin]
   dev:
     nazwa: "Dev"
-    kolor: "#AA00AA"
-    nick: dark_purple
+    kolor: "#00AAAA"
+    nick: dark_aqua
     uprawnienia: [bukkit.command.plugins, bukkit.command.version, minecraft.command.reload]
   wlasciciel:
     nazwa: "Właściciel"
