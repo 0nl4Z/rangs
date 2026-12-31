@@ -1,0 +1,67 @@
+# Kolejnosc od najnizszej do najwyzszej. Wyzsza ranga dziedziczy uprawnienia nizszych.
+# osobne: true = uprawnien tej rangi NIE dziedzicza wyzsze
+# kolor: kolor prefiksu (#RRGGBB), nick: kolor nicku nad glowa i w TAB
+# (black, dark_blue, dark_green, dark_aqua, dark_red, dark_purple, gold, gray,
+#  dark_gray, blue, green, aqua, red, light_purple, yellow, white)
+rangi:
+  gracz:
+    nazwa: "Gracz"
+    kolor: "#AAAAAA"
+    nick: gray
+    uprawnienia: []
+  vip:
+    nazwa: "VIP"
+    kolor: "#55FF55"
+    nick: green
+    uprawnienia: []
+  svip:
+    nazwa: "SVIP"
+    kolor: "#FFAA00"
+    nick: gold
+    uprawnienia: []
+  sponsor:
+    nazwa: "Sponsor"
+    kolor: "#55FFFF"
+    nick: aqua
+    uprawnienia: []
+  lori:
+    nazwa: "Lori"
+    kolor: "#FF55FF"
+    nick: light_purple
+    uprawnienia: []
+  budowlaniec:
+    nazwa: "Budowlaniec"
+    kolor: "#00AAAA"
+    nick: dark_aqua
+    osobne: true
+    uprawnienia: [minecraft.command.gamemode, minecraft.command.teleport]
+  testhelper:
+    nazwa: "TestHelper"
+    kolor: "#FFFF55"
+    nick: yellow
+    uprawnienia: []
+  helper:
+    nazwa: "Helper"
+    kolor: "#5555FF"
+    nick: blue
+    uprawnienia: [minecraft.command.kick]
+  mod:
+    nazwa: "Mod"
+    kolor: "#00AA00"
+    nick: dark_green
+    uprawnienia: [minecraft.command.ban, minecraft.command.pardon, minecraft.command.teleport]
+  admin:
+    nazwa: "Admin"
+    kolor: "#FF5555"
+    nick: red
+    uprawnienia: [minecraft.command.gamemode, minecraft.command.give, kasyno.admin, prace.admin, bp.admin]
+  dev:
+    nazwa: "Dev"
+    kolor: "#AA00AA"
+    nick: dark_purple
+    uprawnienia: [bukkit.command.plugins, bukkit.command.version, minecraft.command.reload]
+  wlasciciel:
+    nazwa: "Właściciel"
+    kolor: "#AA0000"
+    nick: dark_red
+    uprawnienia: [rangi.zarzadzaj]
